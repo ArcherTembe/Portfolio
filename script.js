@@ -8,7 +8,7 @@ const translations = {
     en: {
         'nav.home': 'Home', 'nav.services': 'Services', 'nav.projects': 'Projects', 'nav.education': 'Education', 'nav.contact': 'Contact',
         'hero.greeting': "Hi, It's <span>Árcher</span>", 'hero.rolePrefix': "I'm a", 'hero.hire': 'HIRE',
-        'hero.description': "I'm a 17-year-old technology enthusiast with intermediate skills in Microsoft Office Suite, graphic design, and frontend web development. I am currently expanding my skills in backend and mobile development. Fluent in English and Portuguese.",
+        'hero.description': "I'm a 18-year-old technology enthusiast with intermediate skills in Microsoft Office Suite, graphic design, and frontend web development. I am currently expanding my skills in backend and mobile development. Fluent in English and Portuguese.",
         'sections.services': 'Services', 'sections.projects': 'Projects', 'sections.education': 'Education', 'sections.contact': 'Contact <span>Me</span>',
         'common.learnMore': 'Learn more', 'common.comingSoon': 'Coming Soon', 'common.unavailable': 'This is currently not available.', 'common.moreInfo': 'For more information, please use the contact form.', 'common.close': 'Close',
         'services.fullStack.title': 'Full-Stack Development', 'services.fullStack.text': 'Building clean, responsive web experiences with HTML, CSS and JavaScript. Currently expanding into full-stack development with the PERN stack (PostgreSQL, Express, React, Node.js) along Python. My future goal is learning React Native with TypeScript for cross-platform mobile applications.',
@@ -25,7 +25,7 @@ const translations = {
     pt: {
         'nav.home': 'Início', 'nav.services': 'Serviços', 'nav.projects': 'Projetos', 'nav.education': 'Educação', 'nav.contact': 'Contacto',
         'hero.greeting': 'Olá, sou <span>Árcher</span>', 'hero.rolePrefix': 'Sou', 'hero.hire': 'CONTRATAR',
-        'hero.description': 'Sou um entusiasta de tecnologia de 17 anos, com conhecimentos intermédios em Microsoft Office, design gráfico e desenvolvimento web frontend. Estou a desenvolver competências em backend e desenvolvimento mobile. Sou fluente em inglês e português.',
+        'hero.description': 'Sou um entusiasta de tecnologia de 18 anos, com conhecimentos intermédios em Microsoft Office, design gráfico e desenvolvimento web frontend. Estou a desenvolver competências em backend e desenvolvimento mobile. Sou fluente em inglês e português.',
         'sections.services': 'Serviços', 'sections.projects': 'Projetos', 'sections.education': 'Educação', 'sections.contact': 'Contacte <span>me</span>',
         'common.learnMore': 'Saiba mais', 'common.comingSoon': 'Em breve', 'common.unavailable': 'De momento, isto não está disponível.', 'common.moreInfo': 'Para mais informações, utilize o formulário de contacto.', 'common.close': 'Fechar',
         'services.fullStack.title': 'Desenvolvimento Full-Stack', 'services.fullStack.text': 'Criação de experiências web limpas e responsivas com HTML, CSS e JavaScript. Atualmente estou a aprofundar o desenvolvimento full-stack com a stack PERN (PostgreSQL, Express, React, Node.js) e Python. O meu objetivo é aprender React Native com TypeScript para aplicações mobile multiplataforma.',
