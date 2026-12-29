@@ -55,10 +55,6 @@ const setLanguage = (language) => {
     document.querySelectorAll('[data-i18n-value]').forEach(element => {
         element.value = translations[selectedLanguage][element.dataset.i18nValue];
     });
-    const popupMessage = document.querySelector('.social-popup-message');
-    const popupCloseButton = document.querySelector('.social-popup-link');
-    if (popupMessage) popupMessage.textContent = translations[selectedLanguage]['common.unavailable'];
-    if (popupCloseButton) popupCloseButton.textContent = translations[selectedLanguage]['common.close'];
     languageButtons.forEach(button => {
         const isActive = button.dataset.language === selectedLanguage;
         button.classList.toggle('active', isActive);
@@ -120,51 +116,3 @@ document.addEventListener('click', (e) => {
     }
 });
 
-const socialPopupOverlay = document.querySelector('.social-popup-overlay');
-const socialPopupTitle = document.querySelector('.social-popup-title');
-const socialPopupMessage = document.querySelector('.social-popup-message');
-const socialPopupLink = document.querySelector('.social-popup-link');
-const socialLinks = document.querySelectorAll('.social-link[data-popup]');
-const popupContent = {
-    linkedin: {
-        title: 'LinkedIn',
-        message: 'common.unavailable',
-        url: 'https://www.linkedin.com/'
-    },
-    instagram: {
-        title: 'Instagram',
-        message: 'common.unavailable',
-        url: 'https://www.instagram.com/'
-    },
-    comingSoon: {
-        title: 'Digital Marketing',
-        message: 'common.moreInfo'
-    }
-};
-
-socialLinks.forEach(link => {
-    link.addEventListener('click', (e) => {
-        e.preventDefault();
-        const platform = link.dataset.popup;
-        const content = popupContent[platform];
-        if (!content) return;
-
-        socialPopupTitle.textContent = content.title;
-        socialPopupMessage.textContent = translations[document.body.dataset.language][content.message];
-        socialPopupLink.textContent = translations[document.body.dataset.language]['common.close'];
-        socialPopupOverlay.classList.add('active');
-        socialPopupOverlay.setAttribute('aria-hidden', 'false');
-    });
-});
-
-socialPopupLink.addEventListener('click', () => {
-    socialPopupOverlay.classList.remove('active');
-    socialPopupOverlay.setAttribute('aria-hidden', 'true');
-});
-
-socialPopupOverlay.addEventListener('click', (e) => {
-    if (e.target === socialPopupOverlay) {
-        socialPopupOverlay.classList.remove('active');
-        socialPopupOverlay.setAttribute('aria-hidden', 'true');
-    }
-});
